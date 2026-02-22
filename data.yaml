@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Helmet', 'Motorbike', 'NHelmet', 'PNumber']
+
+roboflow:
+  workspace: helmet-detection-nmzik
+  project: helmet-detection-nsbwm
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/helmet-detection-nmzik/helmet-detection-nsbwm/dataset/2
